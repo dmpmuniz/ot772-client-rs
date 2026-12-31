@@ -1,0 +1,13 @@
+[package]
+name = "tibia-world"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+thiserror.workspace = true
+tibia-assets = { path = "../tibia-assets" }
+tibia-protocol = { path = "../tibia-protocol" }

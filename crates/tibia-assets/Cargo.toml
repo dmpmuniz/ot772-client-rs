@@ -1,0 +1,16 @@
+[package]
+name = "tibia-assets"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+thiserror.workspace = true
+png.workspace = true
+
+[[bin]]
+name = "dump_asset"
+path = "src/bin/dump_asset.rs"

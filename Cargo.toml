@@ -1,0 +1,27 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/tibia-assets",
+    "crates/tibia-protocol",
+    "crates/tibia-world",
+    "crates/tibia-client",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.dependencies]
+thiserror = "2"
+png = "0.17"
+num-bigint = "0.4"
+rand = "0.8"
+anyhow = "1"
+winit = "0.30"
+softbuffer = "0.4"
+wgpu = { version = "24", default-features = false, features = ["wgsl"] }
+pollster = "1"

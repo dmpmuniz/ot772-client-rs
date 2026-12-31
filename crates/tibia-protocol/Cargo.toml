@@ -1,0 +1,13 @@
+[package]
+name = "tibia-protocol"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+thiserror.workspace = true
+num-bigint.workspace = true
+rand.workspace = true
