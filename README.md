@@ -4,6 +4,9 @@ Rust client workspace implementing compatibility with OpenTibia 7.72 servers.
 
 ## Current Status
 
+- `tibia-client` includes intentional visual modifications compared to the original 7.72 client (visual filters, `hd-enhanced` soft lighting/shadows, and extended viewport mode); it is not a strict 1:1 visual replica.
+- `docs/`, `crates/tibia-assets`, `crates/tibia-protocol`, `crates/tibia-world`, and `server/server.mjs` have no windowing or GPU dependencies and can be used as an executable reference for implementing or adapting OpenTibia 7.72 clients in other languages.
+
 ### What Works
 - Four-crate Cargo workspace (`crates/tibia-assets`, `crates/tibia-protocol`, `crates/tibia-world`, `crates/tibia-client`) with `unsafe_code = "forbid"`.
 - Binary asset parsers for `.dat`, `.spr`, and `.pic` with bounds checks against truncated/oversized inputs, plus optional HD PNG overlay packs (`pack.toml` / `pack.cfg`).
